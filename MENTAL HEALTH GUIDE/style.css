@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #a8edea, #fed6e3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+  transition: background 1s ease;
+}
+
+.container {
+  width: 90%;
+  max-width: 520px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  padding: 30px;
+  text-align: center;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.title {
+  font-size: 2rem;
+  color: #2c3e50;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.mood-section h2 {
+  color: #333;
+}
+
+.mood-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.mood-btn {
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  color: white;
+  padding: 10px 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mood-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #7ec8f7, #4d8afc);
+}
+
+.custom-mood {
+  margin: 20px 0;
+}
+
+#userInput {
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: 2px solid #89f7fe;
+  width: 70%;
+  font-size: 1rem;
+  margin-right: 10px;
+}
+
+#analyze-btn {
+  padding: 10px 15px;
+  border-radius: 25px;
+  background: #66a6ff;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.quote-box {
+  background-color: #f9f9f9;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.new-quote-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  border: none;
+  border-radius: 25px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.new-quote-btn:hover {
+  transform: scale(1.05);
+}
+
+.quote-display {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 15px;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+footer {
+  margin-top: 20px;
+  color: #fff;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

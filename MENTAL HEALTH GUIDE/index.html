@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mental Health Guide 🌿</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1 class="title">🌿 Mental Health Guide</h1>
+      <p class="subtitle">Your daily companion for peace, motivation & mindfulness 🌈</p>
+
+      <div class="mood-section">
+        <h2>How are you feeling today?</h2>
+        <div class="mood-buttons">
+          <button class="mood-btn" data-mood="happy">😊 Happy</button>
+          <button class="mood-btn" data-mood="sad">😢 Sad</button>
+          <button class="mood-btn" data-mood="stressed">😖 Stressed</button>
+          <button class="mood-btn" data-mood="tired">😴 Tired</button>
+        </div>
+      </div>
+
+      <div class="custom-mood">
+        <h3>Or type your feeling:</h3>
+        <input type="text" id="userInput" placeholder="e.g., anxiety, lonely, fear..." />
+        <button id="analyze-btn">💭 Get Guidance</button>
+      </div>
+
+      <div class="quote-box">
+        <h2 id="mood-title">✨ Select or Type a Feeling ✨</h2>
+        <p id="mood-message">Your emotions are valid. Let's work through them together. 💚</p>
+      </div>
+
+      <button id="new-quote" class="new-quote-btn">💬 Get a Motivational Quote</button>
+
+      <div class="quote-display">
+        <p id="quote-text">"Your mind is a garden. Nurture it with positive thoughts." 🌸</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>💚 Made to remind you: your mental health matters every single day.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
